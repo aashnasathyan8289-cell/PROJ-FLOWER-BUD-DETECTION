@@ -6,6 +6,8 @@ An AI-powered computer vision and hardware automation project built with **YOLOv
 
 The system is designed for a robotic harvesting arm equipped with a **Pi Camera** and powered by a **Raspberry Pi**:
 
+![Robotic Arm Setup](ARM.jpeg)
+
 1. **Image Capture**: The Pi Camera mounted on the robotic arm captures frames of the target plant.
 2. **AI Detection**: A trained YOLOv8 model (`best.pt`) runs inference on the Raspberry Pi to detect and classify objects into two classes: `bud` and `flower`.
 3. **Actuation Logic**:
@@ -26,6 +28,7 @@ Raspberry Pi + YOLOv8 (best.pt)
 
 | File / Folder | Description |
 | :--- | :--- |
+| `ARM.jpeg` | Photo of the robotic harvesting arm setup. |
 | `bud_detection_yolo_train.ipynb` | Google Colab notebook to extract the dataset, train YOLOv8n, and run test inference with bud/flower counts. |
 | `shuffle.ipynb` | Utility notebook to collect, shuffle, and sequentially rename `.jpg` images from `data/dataset1/` (`buds`, `flower`, `mixr`) into `flower_bud_dataset/`. |
 | `best.pt` | Best trained YOLOv8 model weights from training. |
